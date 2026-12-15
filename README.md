@@ -1,1 +1,0 @@
-# yazawakai.github.io
